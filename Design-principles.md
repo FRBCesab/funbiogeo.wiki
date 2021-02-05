@@ -17,6 +17,12 @@ To ease maintenance funbiogeo should depend on a minimal number of external pack
 
 We could also mention packages used to visualize data such as `ggplot2`.
 
+## Functions
+
+Naming conventions. `snake_case`. package prefix.
+
+Similar named arguments, similar order in arguments, similar named functions.
+
 ## Inputs
 
 ### Basic classes
@@ -33,3 +39,6 @@ S3 class for the sake of simplicity. S4 classes are too rigid, and R6 classes ar
 
 ### As little transformation as possible
 
+## Coding style
+
+Coding for humans not machine.
