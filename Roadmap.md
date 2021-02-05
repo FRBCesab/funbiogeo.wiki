@@ -1,6 +1,6 @@
 The goal of this page is to come up with a roadmap of functionalities needed for `funbiogeo` to prioritize the features we want to develop.
 
-# Core features
+# Core features
 
 * Load all primary data (site × species, species × sites, sites × environment).
 * Match these data to get correspondence between them.
