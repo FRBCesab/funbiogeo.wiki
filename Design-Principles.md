@@ -67,7 +67,10 @@ Site-location objects or environmental layers could be more complex objects than
 
 # Internal representation
 
-S3 class for the sake of simplicity. S4 classes are too rigid, and R6 classes are out of scope as too complex for the goal.
+As `funbiogeo` manipulates similar information across all functions, it would tempting to develop a custom class to work with it.
+But custom classes can be cumbersome to use and can abstract away the details of the dataset to the users.
+
+If at any point be need to define a classe in `funbiogeo` we should probably define an S3 class as it the simplest class system R. S4 classes are too rigid, and R6 classes are out of scope as too complex for `funbiogeo`.
 
 # Outputs
 
