@@ -37,9 +37,33 @@ To ease the burden on users, these arguments should also be similarly ordered wh
 
 # Inputs
 
-## Basic classes
+The basic data manipulated in funbiogeo are:
 
-## Most used representation first
+* site-species occurrence/abundance matrix,
+* species-trait matrix,
+* site-environment matrix,
+* site-location object.
+
+## A note on (taxonomic and spatial) scales
+
+Throughout the package we are sites and species because it would the most common use case but funbiogeo does not actually enforce any specific definitions of taxonomic and spatial scales. As such the entities we call "species" could be sub-species, individuals, genotypes, or even entire communities depending on the way the user define them. Similarly "sites" could be at whatever scale the user is interested in. funbiogeo should work whatever the users' definitions of these scales and be agnostic about them.
+
+## Basic objects, basic classes
+
+For simple input data the most standard R objects and classes should be used.
+
+We input objects should be assumed to be `data.frame`s as they are the most widespread object in R.
+
+* **site-species matrix** should be `data.frame` (or a `matrix`) in the most common format as used by other packages (vegan & others): with **site** as **rows** and **species** as **columns**. Sites names would be used as row names and species names as column names. The intersection of between one column and one row gives the occurrence/abundance of a species in a given site. This matrix should contain only numeric values, if of occurrence with only 0 and 1, if of abundance only positive integer values, if of cover real values between 0 and 100, and if basal area than any possible positive real values.
+* **species-trait matrix** should be `data.frame` (or a `matrix`) in the most common format as used by other packages (vegan & others): with **species** as rows and **traits** as columns. Species names would be used as row names and trait names as column names. The intersection between one column and one row gives the trait of a species. Note that not all traits may be continuous.
+* **site-environment matrix** should be `data.frame` (or a `matrix`) with **sites** as rows and **environmental variables** as columns.
+
+## Complex objects 
+
+Site-location objects or environmental layers could be more complex objects than simple `data.frame` and/or `matrix`. Only standard format should be used to defined them:
+
+* **site-location objects** are assumed to be `sf` objects (or coercible to `sf` such as `sp` objects) that define the location of sites, the first attribute column would define site names. These objects could be spatial points or spatial polygons to define the sites.
+* **environmental layers** are assumed to be `raster` objects that define the variation in a continuous environmental variable. 
 
 # Internal representation
 
@@ -53,5 +77,5 @@ S3 class for the sake of simplicity. S4 classes are too rigid, and R6 classes ar
 
 # Coding style
 
-We are coding for humans and not machines, so the coding style should be as spaved as possible.
+We are coding for humans and not machines, so the coding style should be as spaced as possible.
 We will be following the conventions from [the tidyverse style guide](https://style.tidyverse.org/)
