@@ -1,10 +1,10 @@
-The goal of this page is to come up with a roadmap of functionalities needed for `funbiogeo` to prioritize the features we want to develop.
+The goal of this page is to come up with a roadmap of functionalities needed for `funbiogeo` to prioritize the features to be developed.
 
 # Core features
 
 * Load all primary data (site × species, species × sites, sites × environment).
 * Match these data to get correspondence between them.
-* Filter sites according to certain trait completion threshold (being able to say keep records of sites/species where at least 80% of species are in the trait dataset).
+* Filter sites according to a given trait completion threshold (e.g. keeping records of sites/species where at least 80% of species are in the trait dataset).
 * Compute Community-Weighted Mean using these sites.
 
 # Minimum Viable Product
@@ -21,6 +21,6 @@ The goal of this page is to come up with a roadmap of functionalities needed for
 
 # Real bonus
 
-* parallel computation where it is needed.
+* parallel computation where needed.
 * compatibility with Matrix sparse matrices (actually cheap to implement).
 * linking to automatic trait retrieval databases? automatic occurrences retrieval? (that's a lot of work...).
