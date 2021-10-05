@@ -27,7 +27,7 @@ Those criteria will be relevant to select a package when multiple packages can b
 
 Function names should use snake case (e.g. `snake_case()`): all characters should be lowercase letters separated by underscores.
 
-To avoid name collision, we should prefix all functions names with `fbg_` as it is done by many packages now.
+To avoid name collision, we should prefix all functions names with `fb_` as it is done by many packages now.
 
 ## Arguments
 
